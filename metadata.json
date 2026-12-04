@@ -1,0 +1,8 @@
+{
+  "name": "PHIÊN BẢN APP SOẠN GIÁO ÁN 388",
+  "description": "Ứng dụng chuyên nghiệp hỗ trợ soạn giáo án mầm non và lập kế hoạch giáo dục chuẩn Quyết định số 388/QĐ-BGDĐT",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
